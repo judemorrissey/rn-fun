@@ -4,9 +4,7 @@ import Grid from './Grid';
 
 type PrimitiveItemType = number | string | boolean;
 type ItemType =
-  | PrimitiveItemType
-  | PrimitiveItemType[]
-  | {[key: string]: PrimitiveItemType};
+  PrimitiveItemType | PrimitiveItemType[] | {[key: string]: PrimitiveItemType};
 
 const getRandomInt = (includeZero: boolean) =>
   Math[includeZero ? 'floor' : 'ceil'](Math.random() * 100);

@@ -4,7 +4,7 @@ import type {Pokemon, PokemonQuery} from './gql';
 import * as React from 'react';
 import {useCallback} from 'react';
 import {ActivityIndicator, FlatList, Text, View} from 'react-native';
-import {useQuery} from '@apollo/client';
+import {useQuery} from '@apollo/client/react';
 
 import {capitalize} from 'lib/utils';
 

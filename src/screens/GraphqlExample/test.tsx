@@ -1,16 +1,16 @@
-import type {MockedResponse} from '@apollo/client/testing';
+import type {MockLink} from '@apollo/client/testing';
 
 import * as React from 'react';
 import {render} from '@testing-library/react-native';
-import {MockedProvider} from '@apollo/client/testing';
+import {MockedProvider} from '@apollo/client/testing/react';
 
 import {GraphqlExample} from './GraphqlExample';
 
-const mocks: MockedResponse[] = [];
+const mocks: MockLink.MockedResponse[] = [];
 
-it('renders correctly', () => {
-  render(
-    <MockedProvider addTypename={false} mocks={mocks}>
+it('renders correctly', async () => {
+  await render(
+    <MockedProvider mocks={mocks}>
       <GraphqlExample />
     </MockedProvider>,
   );

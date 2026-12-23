@@ -3,6 +3,6 @@ import {render} from '@testing-library/react-native';
 
 import KenHome from './';
 
-it('renders correctly', () => {
-  render(<KenHome />);
+it('renders correctly', async () => {
+  await render(<KenHome />);
 });

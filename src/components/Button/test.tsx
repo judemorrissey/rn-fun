@@ -3,19 +3,19 @@ import {fireEvent, render} from '@testing-library/react-native';
 
 import Button from '.';
 
-it('renders correctly', () => {
-  render(<Button />);
+it('renders correctly', async () => {
+  await render(<Button />);
 });
 
-it('executes the onPress callback function when pressed', () => {
+it('executes the onPress callback function when pressed', async () => {
   const mockOnPress = jest.fn();
-  const {getByTestId} = render(<Button onPress={mockOnPress} />);
+  const {getByTestId} = await render(<Button onPress={mockOnPress} />);
   const button = getByTestId('button');
 
-  fireEvent.press(button);
+  await fireEvent.press(button);
 
   expect(mockOnPress).toHaveBeenCalled();
 
-  fireEvent.press(button);
+  await fireEvent.press(button);
   expect(mockOnPress).toHaveBeenCalledTimes(2);
 });
