@@ -2,9 +2,6 @@
 build
 coverage
 
-# rcs
-.eslintrc.js
-
 package.json
 
 ### the rest below are copied from .gitignore
