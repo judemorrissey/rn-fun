@@ -2,7 +2,7 @@ import type {StyleProp, ViewStyle} from 'react-native';
 
 import * as React from 'react';
 import {useCallback} from 'react';
-import {ActivityIndicator, Pressable, StyleSheet, Text} from 'react-native';
+import {ActivityIndicator, Pressable, Text} from 'react-native';
 import Animated, {
   useAnimatedStyle,
   useSharedValue,
@@ -48,8 +48,7 @@ function Button(props: Props) {
       onPressIn={onPressIn}
       onPressOut={onPressOut}
       testID="button">
-      <Animated.View
-        style={[StyleSheet.compose(styles.container, style), animatedStyles]}>
+      <Animated.View style={[styles.container, style, animatedStyles]}>
         {showActivityIndicator ? (
           <ActivityIndicator style={styles.activityIndicator} />
         ) : null}

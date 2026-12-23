@@ -8,6 +8,7 @@
  * @format
  */
 
+import type {NativeStackNavigationOptions} from '@react-navigation/native-stack';
 import type {RootStackParams} from 'screens/types';
 
 import * as React from 'react';
@@ -24,13 +25,16 @@ import VeronicaHome from 'screens/VeronicaHome';
 import BlaireHome from 'screens/BlaireHome';
 import GraphqlExample from 'screens/GraphqlExample';
 
+// on iOS the native stack controls the status bar, not `<StatusBar />`
+const SCREEN_OPTIONS: NativeStackNavigationOptions = {statusBarStyle: 'light'};
+
 const Stack = createNativeStackNavigator<RootStackParams>();
 
 const App = () => {
   return (
     <NavigationContainer theme={DarkTheme}>
       <StatusBar barStyle={'light-content'} />
-      <Stack.Navigator initialRouteName="Home">
+      <Stack.Navigator initialRouteName="Home" screenOptions={SCREEN_OPTIONS}>
         <Stack.Screen component={Home} name="Home" />
         <Stack.Screen component={JudeHome} name="JudeHome" />
         <Stack.Screen component={KenHome} name="KenHome" />

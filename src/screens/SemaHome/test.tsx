@@ -3,6 +3,6 @@ import {render} from '@testing-library/react-native';
 
 import SemaHome from './';
 
-it('renders correctly', () => {
-  render(<SemaHome />);
+it('renders correctly', async () => {
+  await render(<SemaHome />);
 });

@@ -3,6 +3,6 @@ import {render} from '@testing-library/react-native';
 
 import JudeHome from './';
 
-it('renders correctly', () => {
-  render(<JudeHome />);
+it('renders correctly', async () => {
+  await render(<JudeHome />);
 });

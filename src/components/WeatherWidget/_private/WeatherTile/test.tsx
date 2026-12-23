@@ -3,7 +3,7 @@ import {render} from '@testing-library/react-native';
 
 import WeatherTile from './';
 
-it('renders correctly', () => {
+it('renders correctly', async () => {
   const datum = {
     air_pressure: 5,
     applicable_date: new Date(),
@@ -21,5 +21,5 @@ it('renders correctly', () => {
     wind_direction_compass: 'NE',
     wind_speed: 5,
   };
-  render(<WeatherTile datum={datum} />);
+  await render(<WeatherTile datum={datum} />);
 });

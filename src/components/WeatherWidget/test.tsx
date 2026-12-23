@@ -3,6 +3,6 @@ import {render} from '@testing-library/react-native';
 
 import WeatherWidget from './';
 
-it('renders correctly', () => {
-  render(<WeatherWidget />);
+it('renders correctly', async () => {
+  await render(<WeatherWidget />);
 });

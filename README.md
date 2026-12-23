@@ -42,22 +42,23 @@ This project has some [VSCode](https://code.visualstudio.com/) niceties included
 
 ## iOS
 - Open `ios/RNFun.xcworkspace` in Xcode
-- install necessary cocoapods `pushd ios; pod install; popd;`
+- install necessary cocoapods `pushd ios; pod install; popd;`, or `bundle install; pushd ios; bundle exec pod install; popd;` for the version pinned in the `Gemfile`
 - build and run the project on an iOS simulator of your choice
 
 
 # Some Environment Setup Stuff
 
 ## General Prerequisites
+- install [Node.js](https://nodejs.org/) 26 (22.13+ and 24.3+ also work)
 - refer to the [React Native CLI Quickstart](https://reactnative.dev/docs/environment-setup) guide (be sure to click the tab that's _not_ `expo` related
 - install [yarn classic](https://classic.yarnpkg.com/lang/en/docs/install/) (V1.x, uses `node_modules`)
   - macOS: I used homebrew to install mine `brew install yarn`
 
 ## Android
 - Install a Java runtime
-  - macOS: use brew to install `brew install openjdk@11`
+  - macOS: use brew to install `brew install openjdk@17`
 - Install [Android Studio](https://developer.android.com/studio)
-  - Be sure to run it and install the Android SDK (32 at the time of writing)
+  - Be sure to run it and install the Android SDK (37 at the time of writing)
   - Grab the Android SDK path from the SDK Manager preferences menu <img width="984" alt="image" src="https://user-images.githubusercontent.com/5974771/162283452-901b881e-00f4-46d8-96af-e282736cef15.png">
   - add the following to your bash or zsh rc
 ```

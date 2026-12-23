@@ -4,8 +4,8 @@ import {render} from '@testing-library/react-native';
 
 import Home from './';
 
-it('renders correctly', () => {
-  render(
+it('renders correctly', async () => {
+  await render(
     <NavigationContainer>
       <Home />
     </NavigationContainer>,

@@ -1,5 +1,6 @@
 import * as React from 'react';
-import {ApolloClient, ApolloProvider, InMemoryCache} from '@apollo/client';
+import {ApolloClient, HttpLink, InMemoryCache} from '@apollo/client';
+import {ApolloProvider} from '@apollo/client/react';
 
 import GraphqlExample from './GraphqlExample';
 
@@ -7,7 +8,7 @@ type Props = {};
 
 const POKEAPI_GQL_CLIENT = new ApolloClient({
   cache: new InMemoryCache(),
-  uri: 'https://beta.pokeapi.co/graphql/v1beta',
+  link: new HttpLink({uri: 'https://beta.pokeapi.co/graphql/v1beta'}),
 });
 
 function Wrapper(props: Props) {

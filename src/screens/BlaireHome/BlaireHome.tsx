@@ -86,7 +86,7 @@ function BlaireHome(props: Props) {
   }, [pairs]);
 
   const onPressCard = useCallback(
-    (card) => () => {
+    (card: Card) => () => {
       if (isCardPressEnabled) {
         if (choiceOne == null) {
           setChoiceOne(card);
